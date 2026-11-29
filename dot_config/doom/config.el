@@ -21,8 +21,8 @@
 ;; See 'C-h v doom-font' for documentation and more examples of what they
 ;; accept. For example:
 ;;
-(setq doom-font (font-spec :family "JetBrainsMono Nerd Font" :size 17 :weight 'normal)
-      doom-variable-pitch-font (font-spec :family "JetBrainsMono Nerd Font" :size 17 :weight 'normal))
+(setq doom-font (font-spec :family "Iosevka Nerd Font Propo" :size 20 :weight 'normal)
+      doom-variable-pitch-font (font-spec :family "Iosevka Nerd Font Propo" :size 20 :weight 'normal))
 ;;
 ;; If you or Emacs can't find your font, use 'M-x describe-font' to look them
 ;; up, `M-x eval-region' to execute elisp code, and 'M-x doom/reload-font' to
@@ -89,11 +89,12 @@
 (setq-hook! 'c++-mode-hook
   +format-with-lsp nil)
 
-(after! hl-todo
+(after! hl-
   (setq! hl-todo-keyword-faces
-         '(("TODO"   . "#FF0000")
-           ("FIXME"  . "#DC752F")
-           ("WARN"   . "#DC752F")
+         '(("TODO"   . "#DC752F")
+           ("FIXME"  . "#FF0000")
+           ("WARN"   . "#FF0000")
            ("HACK"   . "#B1951D")
            ("REVIEW" . "#4F97D7")
+           ("DEBUG"  . "#FFFF00")
            ("NOTE"   . "#00FF00"))))

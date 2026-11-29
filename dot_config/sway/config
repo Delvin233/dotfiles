@@ -76,13 +76,17 @@ bindsym $mod+Control+b exec kitty --class "float_tui" -e bluetui
 # Force ANY window with the class "float_tui" to be floating and centered
 for_window [app_id="float_tui"] floating enable, resize set 1200 600, move position center
 
+# making specific windows floating
+for_window [title="(?i)^Handmade$"] floating enable
+for_window [title="(?i)^hoorraa$"] floating enable
+
 # Using ncpamixer for volume
 bindsym $mod+Control+a exec kitty --class "float_tui" -e ncpamixer
 
 ### Output configuration
 #
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)
-output "*" bg /home/delvo/Downloads/mayuri-girl.jpg fill
+output "*" bg /home/delvo/Downloads/yamamoto.jpg fill
 #
 # Example configuration:
 #
@@ -288,18 +292,18 @@ bindsym $mod+shift+p exec 'grim -g "$(slurp)" "$HOME/Pictures/Screenshots/Screen
 #
 # Read `man 5 sway-bar` for more information about this section.
 bar {
-   # swaybar_command waybar
-    position top
+   swaybar_command waybar
+    # position top
 
     # When the status_command prints a new line to stdout, swaybar updates.
     # The default just shows the current date and time.
-    status_command while date +'%Y-%m-%d %X'; do sleep 1; done
+    # status_command while date +'%Y-%m-%d %X'; do sleep 1; done
 
-    colors {
-       # statusline #ffffff
-        #background #323232
-        #inactive_workspace #32323200 #32323200 #5c5c5c
-    }
+    # colors {
+    #    # statusline #ffffff
+    #     #background #323232
+    #     #inactive_workspace #32323200 #32323200 #5c5c5c
+    # }
 }
 
 # Window gaps configuration
@@ -310,6 +314,13 @@ smart_gaps on
 # Border style definition
 default_border pixel 2
 default_floating_border pixel 2
+
+# Vibrant Teal Neon palette
+# class                 border  backgr. text    indicator child_border
+client.focused          #0000FF #1d4559 #ffffff #0000FF   #0000FF
+client.focused_inactive #1d4559 #112936 #aaaaaa #1d4559   #1d4559
+client.unfocused        #112936 #112936 #888888 #112936   #112936
+client.urgent           #ff3366 #ff3366 #ffffff #ff3366   #ff3366
 
 exec lxqt-policykit-agent
 
