@@ -78,7 +78,7 @@ for_window [app_id="float_tui"] floating enable, resize set 1200 600, move posit
 
 # making specific windows floating
 for_window [title="(?i)^Handmade$"] floating enable
-for_window [title="(?i)^hoorraa$"] floating enable
+for_window [title="(?i)^del-SDL$"] floating enable
 
 # Using ncpamixer for volume
 bindsym $mod+Control+a exec kitty --class "float_tui" -e ncpamixer
@@ -292,18 +292,18 @@ bindsym $mod+shift+p exec 'grim -g "$(slurp)" "$HOME/Pictures/Screenshots/Screen
 #
 # Read `man 5 sway-bar` for more information about this section.
 bar {
-   swaybar_command waybar
-    # position top
+   # swaybar_command waybar
+    position bottom
 
     # When the status_command prints a new line to stdout, swaybar updates.
     # The default just shows the current date and time.
-    # status_command while date +'%Y-%m-%d %X'; do sleep 1; done
+    status_command while date +'%Y-%m-%d %X'; do sleep 1; done
 
-    # colors {
-    #    # statusline #ffffff
-    #     #background #323232
-    #     #inactive_workspace #32323200 #32323200 #5c5c5c
-    # }
+    colors {
+       # statusline #ffffff
+        #background #323232
+        #inactive_workspace #32323200 #32323200 #5c5c5c
+    }
 }
 
 # Window gaps configuration

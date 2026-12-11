@@ -16,3 +16,5 @@ alias grep='grep --color=auto'
 export EDITOR="emacsclient"
 export VISUAL="emacsclient"
 PS1='[\u@\h \W]\$ '
+export PATH="$PATH:/home/delvo/.dotnet/tools"
+

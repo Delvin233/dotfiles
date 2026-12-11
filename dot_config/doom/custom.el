@@ -50,7 +50,8 @@
      "4594d6b9753691142f02e67b8eb0fda7d12f6cc9f1299a49b819312d6addad1d"
      "13096a9a6e75c7330c1bc500f30a8f4407bd618431c94aeab55c9855731a95e1" default))
  '(package-selected-packages
-   '(base16-theme clang-format melpa-upstream-visit night-owl-theme yaml-mode)))
+   '(base16-theme clang-format gruber-darker-theme kanagawa-themes melpa-upstream-visit night-owl-theme
+     tokyo-night yaml-mode)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.

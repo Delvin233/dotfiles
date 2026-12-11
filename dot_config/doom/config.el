@@ -21,8 +21,8 @@
 ;; See 'C-h v doom-font' for documentation and more examples of what they
 ;; accept. For example:
 ;;
-(setq doom-font (font-spec :family "Iosevka Nerd Font Propo" :size 20 :weight 'normal)
-      doom-variable-pitch-font (font-spec :family "Iosevka Nerd Font Propo" :size 20 :weight 'normal))
+(setq doom-font (font-spec :family "Iosevka Nerd Font Propo" :size 18 :weight 'normal)
+      doom-variable-pitch-font (font-spec :family "Iosevka Nerd Font Propo" :size 18 :weight 'normal))
 ;;
 ;; If you or Emacs can't find your font, use 'M-x describe-font' to look them
 ;; up, `M-x eval-region' to execute elisp code, and 'M-x doom/reload-font' to
@@ -33,7 +33,7 @@
 ;; available. You can either set `doom-theme' or manually load a theme with the
 ;; `load-theme' function. This is the default:
 ;; (setq doom-theme 'doom-homage-black)
-(setq doom-theme 'doom-homage-black)
+(setq doom-theme 'doom-gruvbox)
 
 ;; fixing fish issue
 (setq shell-file-name (executable-find "bash"))
@@ -82,6 +82,9 @@
 (setq-default fill-column 100)
 (global-display-fill-column-indicator-mode t)
 
+;; context on the modeline
+(which-function-mode 1)
+
 ;;; :lang-gdscript
 ;;; I created a symlink after installing gdscript-formatter
 ;;; sudo ln -s /usr/bin/gdscript-formatter /usr/bin/gdformat
@@ -98,3 +101,14 @@
            ("REVIEW" . "#4F97D7")
            ("DEBUG"  . "#FFFF00")
            ("NOTE"   . "#00FF00"))))
+
+;; bloat from unity
+;; (after! lsp-csharp
+;;   ;; Use your system-installed OmniSharp (e.g., from AUR /usr/bin/omnisharp)
+;;   (setq lsp-csharp-server-path (executable-find "omnisharp"))
+;;   ;; Enable Roslyn analyzers for better Unity diagnostics & docs
+;;   (setq lsp-csharp-omnisharp-roslyn-store-path nil))
+
+;; (after! eglot
+;;   (add-to-list 'eglot-server-programs
+;;                '((csharp-mode csharp-ts-mode) . ("omnisharp" "-lsp"))))
