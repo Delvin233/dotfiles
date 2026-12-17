@@ -54,5 +54,6 @@
 ;; (unpin! t)
 ;; In ~/.doom.d/packages.el
 (package! base16-theme)
-(package! ef-themes)
 (package! kanagawa-themes)
+(package! jbeans-theme)
+(package! catppuccin-theme)

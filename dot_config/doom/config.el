@@ -33,7 +33,7 @@
 ;; available. You can either set `doom-theme' or manually load a theme with the
 ;; `load-theme' function. This is the default:
 ;; (setq doom-theme 'doom-homage-black)
-(setq doom-theme 'doom-gruvbox)
+(setq doom-theme 'doom-tokyo-night)
 
 ;; fixing fish issue
 (setq shell-file-name (executable-find "bash"))
@@ -101,14 +101,3 @@
            ("REVIEW" . "#4F97D7")
            ("DEBUG"  . "#FFFF00")
            ("NOTE"   . "#00FF00"))))
-
-;; bloat from unity
-;; (after! lsp-csharp
-;;   ;; Use your system-installed OmniSharp (e.g., from AUR /usr/bin/omnisharp)
-;;   (setq lsp-csharp-server-path (executable-find "omnisharp"))
-;;   ;; Enable Roslyn analyzers for better Unity diagnostics & docs
-;;   (setq lsp-csharp-omnisharp-roslyn-store-path nil))
-
-;; (after! eglot
-;;   (add-to-list 'eglot-server-programs
-;;                '((csharp-mode csharp-ts-mode) . ("omnisharp" "-lsp"))))
